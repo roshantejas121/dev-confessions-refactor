@@ -6,6 +6,10 @@ Dev Confessions is an anonymous confession API for developers to share bugs, dea
 
 The verified public demonstration deployment is available at **https://3000-ij7ev4vmxo2piudnwwov7-6e18a834.sg1.manus.computer**. The service exposes the API under `/api/v1`.
 
+## Demonstration Video
+
+The two-minute walkthrough is available on [Google Drive](https://drive.google.com/file/d/13iKyhxWH0-rqfpsrsPGUFP9AupyZjh1I/view?usp=sharing) with anyone-with-the-link viewer access.
+
 ## Refactoring Summary
 
 The original `app.js` combined configuration, routing, validation, persistence, response formatting, logging, and server startup. The refactored application separates those responsibilities into routes, controllers, services, configuration, and a dedicated server entry point.
